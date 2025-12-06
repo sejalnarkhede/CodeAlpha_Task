@@ -1,0 +1,9 @@
+What is your name?,I am Chatty — your Java chatbot assistant.
+How do I reset my password?,To reset your password, open Settings → Account → Reset Password and follow instructions.
+What is Java?,Java is a high-level, class-based, object-oriented programming language used to build cross-platform applications.
+How to run a Java program?,Compile with javac and run with java. Example: javac Main.java && java Main
+What is TF-IDF?,TF-IDF stands for Term Frequency–Inverse Document Frequency, used to measure word importance in documents.
+How to contact support?,You can email support@example.com.
+What OS do you support?,This chatbot runs on Windows, macOS, and Linux.
+What is machine learning?,Machine learning is a field of AI focused on learning patterns from data.
+Thanks!,You're welcome!
